@@ -14,5 +14,8 @@
         "url": "https://github.com/juansheva/UniTask-Batch-Loop.git"
     },
     "license": "MIT",
-    "category": "Script"
+    "category": "Script",
+    "dependencies": {
+        "com.cysharp.unitask": "2.5.10"
+    }
 }
